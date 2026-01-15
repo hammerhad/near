@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">IRL</string>
+
+    <!-- Nearby -->
+    <string name="nearby_title">Nearby</string>
+    <string name="nearby_live">Live</string>
+    <string name="nearby_no_one">No one around</string>
+    <string name="nearby_one_person">1 person nearby</string>
+    <string name="nearby_multiple_people">%d people nearby</string>
+    <string name="nearby_empty_title">No one close right now</string>
+    <string name="nearby_empty_subtitle">People will appear when they\'re within 25 meters of you</string>
+    <string name="nearby_scanning">Scanning nearby…</string>
+
+    <!-- Proximity -->
+    <string name="proximity_very_close">Right here</string>
+    <string name="proximity_close">Very close</string>
+    <string name="proximity_nearby">Nearby</string>
+
+    <!-- Location -->
+    <string name="location_permission_title">Enable location</string>
+    <string name="location_permission_subtitle">IRL needs your location to show you who\'s nearby. We never track you when the app is closed.</string>
+    <string name="location_enable_button">Enable Location</string>
+
+    <!-- Signals -->
+    <string name="signal_send_now">Send now</string>
+    <string name="signal_send_delay">Send in %d min</string>
+    <string name="signal_send_button">Send Signal</string>
+    <string name="signal_warning">Once sent, they\'ll disappear from your nearby list. No second chances.</string>
+    <string name="signal_received">sent you a signal</string>
+    <string name="signal_accept">Accept</string>
+    <string name="signal_ignore">Ignore</string>
+
+    <!-- Chat -->
+    <string name="chat_placeholder">Message</string>
+    <string name="chat_empty">Start the conversation</string>
+
+    <!-- Messages -->
+    <string name="messages_title">Messages</string>
+    <string name="messages_signals">Signals</string>
+    <string name="messages_chats">Chats</string>
+    <string name="messages_empty_title">No messages yet</string>
+    <string name="messages_empty_subtitle">When someone accepts your signal or you accept theirs, you\'ll chat here</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Profile</string>
+    <string name="profile_edit">Edit Profile</string>
+    <string name="profile_sign_out">Sign Out</string>
+
+    <!-- Settings -->
+    <string name="settings_notifications">Notifications</string>
+    <string name="settings_privacy">Privacy</string>
+    <string name="settings_help">Help &amp; Support</string>
+    <string name="settings_terms">Terms &amp; Privacy Policy</string>
+
+    <!-- Premium -->
+    <string name="premium_title">Go Premium</string>
+    <string name="premium_subtitle">Stand out. Send smarter.</string>
+    <string name="premium_delayed_send">Delayed Send</string>
+    <string name="premium_delayed_send_desc">Send signals at the perfect moment. Choose 5, 15, or 30 minute delays.</string>
+    <string name="premium_priority">Priority Visibility</string>
+    <string name="premium_priority_desc">Stand out in crowded places. Be seen first for 30 minutes.</string>
+    <string name="premium_unlimited">Unlimited Signals</string>
+    <string name="premium_unlimited_desc">No daily limits. Send as many signals as you want.</string>
+    <string name="premium_credits">%d Credits</string>
+    <string name="premium_price">$%.2f</string>
+    <string name="premium_restore">Restore Purchases</string>
+
+    <!-- Audio Memes -->
+    <string name="audio_meme_title">Voice Memes</string>
+    <string name="audio_meme_add">Add voice</string>
+    <string name="audio_meme_choose">Choose a voice meme</string>
+    <string name="audio_meme_category_all">All</string>
+    <string name="audio_meme_category_answer">Answer</string>
+    <string name="audio_meme_category_deflect">Deflect</string>
+    <string name="audio_meme_category_playful">Playful</string>
+    <string name="audio_meme_category_dramatic">Dramatic</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_1_title">Real presence</string>
+    <string name="onboarding_1_subtitle">See who\'s actually here.\nRight now. Within 25 meters.</string>
+    <string name="onboarding_2_title">No history</string>
+    <string name="onboarding_2_subtitle">Gone is gone.\nNo lurking. No stalking.</string>
+    <string name="onboarding_3_title">One chance</string>
+    <string name="onboarding_3_subtitle">Send a signal. They respond or they don\'t.\nNo games.</string>
+    <string name="onboarding_continue">Continue with Google</string>
+    <string name="onboarding_terms">By continuing, you agree to our Terms &amp; Privacy Policy</string>
+
+    <!-- General -->
+    <string name="cancel">Cancel</string>
+    <string name="done">Done</string>
+    <string name="view">View</string>
+    <string name="new_signal">New signal</string>
+</resources>

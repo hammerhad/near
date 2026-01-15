@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.IRL" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">@color/background</item>
+        <item name="android:navigationBarColor">@color/background</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:windowBackground">@color/background</item>
+    </style>
+
+    <color name="background">#0A0A0A</color>
+    <color name="surface">#141414</color>
+    <color name="surface_elevated">#1C1C1C</color>
+    <color name="text_primary">#FAFAFA</color>
+    <color name="text_secondary">#A1A1A1</color>
+    <color name="text_tertiary">#525252</color>
+    <color name="accent">#FFFFFF</color>
+    <color name="premium">#A855F7</color>
+    <color name="success">#22C55E</color>
+    <color name="error">#EF4444</color>
+</resources>
